@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.npm-cache/
+.playwright-mcp/
+
+# Local visual verification artifacts
+/image-replacement-check.png
+/prototype-1242x1656.png
+/prototype-1242x1656-final.png
+/qa-side-by-side.png
+/哈佛研究女性逆龄海报-独立模板.html
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.log
